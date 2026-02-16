@@ -1,0 +1,2 @@
+I have added the link for database in .env file from the neon website 
+and than used its link in the project using ahsan.build@gmail.com account.
